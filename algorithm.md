@@ -133,3 +133,5 @@ EuclideanDistance(Point a, Point b)
 Point(float x, float y, int strokeId)   
 
 생성자로 변수들을 초기화 시켜준다.
+
+[출처] https://depts.washington.edu/aimgroup/proj/dollar/pdollar.html
